@@ -11,3 +11,4 @@ please do the following in order
    * Distance Matrix API
    * Geocoding API
  from google console 
+6. the issues tab . we will use it to assign each other tasks that need urgent attention
