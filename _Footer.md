@@ -12,3 +12,5 @@ please do the following in order
    * Geocoding API
  from google console 
 6. the issues tab . we will use it to assign each other tasks that need urgent attention
+
+7. google admob for advertisements
