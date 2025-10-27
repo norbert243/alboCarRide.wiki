@@ -1,6 +1,7 @@
-just like how we sign up on whatsapp do the following:
+for today 
+look at the https://github.com/albotech405/alboWebsite its our website for the company. 
+look at it make sure its fit for a company website you can make edits where possible.
 
-Implement passwordless auth:
-	•	User enters phone number → app sends OTP via SMS.
-	•	User inputs OTP → backend verifies and returns an auth token.
-	•	The app stores a persistent token and uses it for all requests so the user doesn’t have to sign in again unless they explicitly log out or token is revoked.
+on the app make sure the support feature works well. check formspree it will help you with that . the login details are albotech405@gmail.com and password is 243BRUtus@
+
+ 
