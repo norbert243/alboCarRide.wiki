@@ -9,3 +9,5 @@ on the driver side
 
 1. make sure the driver can see available customers or riders and their location.
 2. ensure that the driver can select the customer they want ( this can be a dummy feature)
+
+for the sign up process where it says +27 make sure we can add area codes for lesotho , botswana , zimbabwe , swaziland and DRC
