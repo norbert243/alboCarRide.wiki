@@ -1,3 +1,5 @@
 FEATURES FOR LATER
 
-performance matrics
+Performance matrics
+French language support
+safety Agents
