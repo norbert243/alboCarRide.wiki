@@ -1,8 +1,17 @@
-for this week. 
+next week
 
-1. lets ensure that customers can actually book rides.
-2. drivers should be able to view requests and select which one they want. 
-3. drivers should also be able to negotiate prices 
-4. ensure that the map is visible for both driver and customer( use google maps api for this, the api is on googles docs).
+1.implement share live location
+2.recent destinations
+3.saved addresses
+4.implement payshap , orange money, airtel money and mpesa payment systems
+5.
 
-5. do a research on how we can add payments to the app. 
+research
+1,driver tier system
+2.implement emergency SOS
+3.research on credit or debit card payment systems on the app
+4.heat map intergration
+
+
+
+
